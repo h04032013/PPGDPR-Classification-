@@ -1,8 +1,6 @@
 {
   "dataset": "PPGDPR",
-  "dataset_path": "/Users/haylin_mac/Desktop/Lab1/PPGDPR_Classifier/PPGDPR/data/data.tsv",
-  "start_index": 0,
-  "num_records": 0,
+  "num_records": 36610,
   "records": [
     {
       "record_index": 0,
@@ -89676,7 +89674,7 @@
     },
     {
       "record_index": 12810,
-      "sentence": "We regularly collect and use information that could identify an individual ( Personal data ? , in particular about your purchase or use of our products , services , mobile and software applications and websites ( “you ? “your ? ",
+      "sentence": "We regularly collect and use information that could identify an individual ( Personal data ? , in particular about your purchase or use of our products , services , mobile and software applications and websites ( \u201cyou ? \u201cyour ? ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -89690,7 +89688,7 @@
     },
     {
       "record_index": 12812,
-      "sentence": "The purpose of this privacy policy is to provide a clear explanation of when , why and how we collect and use personal data ( “Policy ? . ",
+      "sentence": "The purpose of this privacy policy is to provide a clear explanation of when , why and how we collect and use personal data ( \u201cPolicy ? . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -89851,21 +89849,21 @@
     },
     {
       "record_index": 12835,
-      "sentence": "The collection and use of location information is for weather report and if you refuse to or stop providing it , or we can’t provide any weather information at all ",
+      "sentence": "The collection and use of location information is for weather report and if you refuse to or stop providing it , or we can\u2019t provide any weather information at all ",
       "label": "1",
       "label_name": "Collect Personal Information",
       "filename": "certain7.github.io"
     },
     {
       "record_index": 12836,
-      "sentence": "For more details on location information , you can also find out in the following section of “Permissions on your device ? ",
+      "sentence": "For more details on location information , you can also find out in the following section of \u201cPermissions on your device ? ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
     },
     {
       "record_index": 12837,
-      "sentence": "When you choose to activate our App Lock function , you may choose to provide us a valid email address as the “recovery email”which could be used to reset the password of your App Lock ( you may choose not to set the recovery email , but in this case we’ll not be able to help you reset a password ) . ",
+      "sentence": "When you choose to activate our App Lock function , you may choose to provide us a valid email address as the \u201crecovery email\u201dwhich could be used to reset the password of your App Lock ( you may choose not to set the recovery email , but in this case we\u2019ll not be able to help you reset a password ) . ",
       "label": "1",
       "label_name": "Collect Personal Information",
       "filename": "certain7.github.io"
@@ -89900,7 +89898,7 @@
     },
     {
       "record_index": 12842,
-      "sentence": "These include the permissions described in the list below ( please take note that we may revise and update this list from time to time , for the reasons such as update or revision of our product , technology upgrading such as changes in your phone’s operating system , or legal and policy requirements ",
+      "sentence": "These include the permissions described in the list below ( please take note that we may revise and update this list from time to time , for the reasons such as update or revision of our product , technology upgrading such as changes in your phone\u2019s operating system , or legal and policy requirements ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -89956,7 +89954,7 @@
     },
     {
       "record_index": 12850,
-      "sentence": "You can check if such permissions are allowed or not for our product and service , which can be done by checking “Settings ? Apps”and / or “Settings ? Permissions”in your device , and thereby decide whether each permission will continue to be allowed or will be denied ",
+      "sentence": "You can check if such permissions are allowed or not for our product and service , which can be done by checking \u201cSettings ? Apps\u201dand / or \u201cSettings ? Permissions\u201din your device , and thereby decide whether each permission will continue to be allowed or will be denied ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -89970,7 +89968,7 @@
     },
     {
       "record_index": 12852,
-      "sentence": "In case that you’re unable to carry out relevant steps and adjust the settings in your currently-used product or device , please contact us or the OEM of you device . ",
+      "sentence": "In case that you\u2019re unable to carry out relevant steps and adjust the settings in your currently-used product or device , please contact us or the OEM of you device . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90012,7 +90010,7 @@
     },
     {
       "record_index": 12858,
-      "sentence": "We may obtain or receive from third parties your account information ( including not be limited to account avatar , nickname etc . ) which you’ve allowed them to share , and thereby binding your account at the third parties with your personal account in our product and service , and allowing you to directly log into ( or by hyperlink ) our account via the third party account to use our product and service ",
+      "sentence": "We may obtain or receive from third parties your account information ( including not be limited to account avatar , nickname etc . ) which you\u2019ve allowed them to share , and thereby binding your account at the third parties with your personal account in our product and service , and allowing you to directly log into ( or by hyperlink ) our account via the third party account to use our product and service ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90047,7 +90045,7 @@
     },
     {
       "record_index": 12863,
-      "sentence": "We’re unable to 100 % verify and ensure the third parties are sharing your information to us in a legitimate way . ",
+      "sentence": "We\u2019re unable to 100 % verify and ensure the third parties are sharing your information to us in a legitimate way . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90096,7 +90094,7 @@
     },
     {
       "record_index": 12870,
-      "sentence": "For the purpose of this Policy , “children”refer to persons under the age of 16 ( in the laws of some countries , this age limit maybe higher , in such case such age limit will apply to those subject to such laws ) . ",
+      "sentence": "For the purpose of this Policy , \u201cchildren\u201drefer to persons under the age of 16 ( in the laws of some countries , this age limit maybe higher , in such case such age limit will apply to those subject to such laws ) . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90117,7 +90115,7 @@
     },
     {
       "record_index": 12873,
-      "sentence": "We’ll comply with local laws regarding children’s right protection applicable to our product and service ",
+      "sentence": "We\u2019ll comply with local laws regarding children\u2019s right protection applicable to our product and service ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90131,7 +90129,7 @@
     },
     {
       "record_index": 12875,
-      "sentence": "If you believe we have collected information from any child in error or have questions or concerns about our any other practices relating to children , please notify us and we will take proper actions to investigate and promptly solve relevant issues In case we find out that we’ve collected children’s information without prior consents from their lawful guardians , we’ll make efforts to quickly delete relevant data . ",
+      "sentence": "If you believe we have collected information from any child in error or have questions or concerns about our any other practices relating to children , please notify us and we will take proper actions to investigate and promptly solve relevant issues In case we find out that we\u2019ve collected children\u2019s information without prior consents from their lawful guardians , we\u2019ll make efforts to quickly delete relevant data . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90264,7 +90262,7 @@
     },
     {
       "record_index": 12894,
-      "sentence": "our use of your personal data is necessary to support ‘legitimate interests ? that we have as a business ( for example , to improve our products , or to carry out analytics across our datasets ) , provided it is always carried out in a way that is proportionate , and that respects your privacy rights . ",
+      "sentence": "our use of your personal data is necessary to support \u2018legitimate interests ? that we have as a business ( for example , to improve our products , or to carry out analytics across our datasets ) , provided it is always carried out in a way that is proportionate , and that respects your privacy rights . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90306,7 +90304,7 @@
     },
     {
       "record_index": 12900,
-      "sentence": "For the types information you’ve consented to provide us while using our product or service , you’re deemed to have granted us authorization to continuously use such information throughout the period you use our product or service- unless you have deleted such information ( either by yourself or by informing us , pursuant to this Privacy Policy ) or , by effective settings or notice , refused our continued usage of the information ",
+      "sentence": "For the types information you\u2019ve consented to provide us while using our product or service , you\u2019re deemed to have granted us authorization to continuously use such information throughout the period you use our product or service- unless you have deleted such information ( either by yourself or by informing us , pursuant to this Privacy Policy ) or , by effective settings or notice , refused our continued usage of the information ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90397,7 +90395,7 @@
     },
     {
       "record_index": 12913,
-      "sentence": "when the collection or usage is necessary for academic or research institutes to make statistical or academy research for public interests , and when such results of research are being disclosed , the personal data contained has been made to be “de-identified ? ",
+      "sentence": "when the collection or usage is necessary for academic or research institutes to make statistical or academy research for public interests , and when such results of research are being disclosed , the personal data contained has been made to be \u201cde-identified ? ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90453,7 +90451,7 @@
     },
     {
       "record_index": 12921,
-      "sentence": "If you don’t wish to allow their access and processing , please contact us to make your notice ",
+      "sentence": "If you don\u2019t wish to allow their access and processing , please contact us to make your notice ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90467,7 +90465,7 @@
     },
     {
       "record_index": 12923,
-      "sentence": "Please review the third party’s privacy policy , as their data processing will not be covered by this Policy ; ",
+      "sentence": "Please review the third party\u2019s privacy policy , as their data processing will not be covered by this Policy ; ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90572,7 +90570,7 @@
     },
     {
       "record_index": 12938,
-      "sentence": "This constitutes “profiling”in respect of which more information is provided at Section 7 of this Policy . ",
+      "sentence": "This constitutes \u201cprofiling\u201din respect of which more information is provided at Section 7 of this Policy . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90614,7 +90612,7 @@
     },
     {
       "record_index": 12944,
-      "sentence": "For example , the EU–US Privacy Shield for the protection of personal data transferred to the US . ",
+      "sentence": "For example , the EU\u2013US Privacy Shield for the protection of personal data transferred to the US . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90635,7 +90633,7 @@
     },
     {
       "record_index": 12947,
-      "sentence": "“Automated decision making”refers to a decision which is taken though the automated processing of your personal data alone ",
+      "sentence": "\u201cAutomated decision making\u201drefers to a decision which is taken though the automated processing of your personal data alone ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90838,7 +90836,7 @@
     },
     {
       "record_index": 12976,
-      "sentence": "following a successful right to object ( see “objection”below ) ; or ",
+      "sentence": "following a successful right to object ( see \u201cobjection\u201dbelow ) ; or ",
       "label": "8",
       "label_name": "Right to Object to Processing",
       "filename": "certain7.github.io"
@@ -90887,7 +90885,7 @@
     },
     {
       "record_index": 12983,
-      "sentence": "its accuracy is contested ( see “rectification”below ) , to allow us to verify its accuracy ; or ",
+      "sentence": "its accuracy is contested ( see \u201crectification\u201dbelow ) , to allow us to verify its accuracy ; or ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -90943,7 +90941,7 @@
     },
     {
       "record_index": 12991,
-      "sentence": "You can ask us to provide your personal data to you in a structured , commonly used , machine-readable format , or you can ask to have it “ported”directly to another data controller , but in each case only where : the processing is based on your consent or the performance of a contract with you ; and the processing is carried out by automated means . ",
+      "sentence": "You can ask us to provide your personal data to you in a structured , commonly used , machine-readable format , or you can ask to have it \u201cported\u201ddirectly to another data controller , but in each case only where : the processing is based on your consent or the performance of a contract with you ; and the processing is carried out by automated means . ",
       "label": "9",
       "label_name": "Right to Data Portability",
       "filename": "certain7.github.io"
@@ -91174,7 +91172,7 @@
     },
     {
       "record_index": 13024,
-      "sentence": "Please take care to protect the security of your personal data , and especially avoid sharing sensitive personal data when you’re uncertain about the security of data transfer . ",
+      "sentence": "Please take care to protect the security of your personal data , and especially avoid sharing sensitive personal data when you\u2019re uncertain about the security of data transfer . ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -91195,7 +91193,7 @@
     },
     {
       "record_index": 13027,
-      "sentence": "Where the relevant information and data collected is stored on your device , security is also dependent on your device’s own secure storage functionality ",
+      "sentence": "Where the relevant information and data collected is stored on your device , security is also dependent on your device\u2019s own secure storage functionality ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -91251,7 +91249,7 @@
     },
     {
       "record_index": 13035,
-      "sentence": "We use such technologies to provide more tailored services and user experiences , and for purposes such as remembering your account identity or analyzing your account’s security ; analyzing your usage of our product and service ; advertisement optimization ( helping us to provide you with more targeted advertisements instead of general advertisements based on your information ) ",
+      "sentence": "We use such technologies to provide more tailored services and user experiences , and for purposes such as remembering your account identity or analyzing your account\u2019s security ; analyzing your usage of our product and service ; advertisement optimization ( helping us to provide you with more targeted advertisements instead of general advertisements based on your information ) ",
       "label": "0",
       "label_name": "Other",
       "filename": "certain7.github.io"
@@ -91825,7 +91823,7 @@
     },
     {
       "record_index": 13117,
-      "sentence": "You can visit the Site ( CUS , Chatus , ChatϦs , ?hatous , Chtous , ?hatous , ?hatous ) without providing any Personal Data ",
+      "sentence": "You can visit the Site ( CUS , Chatus , Chat\u03e6s , ?hatous , Chtous , ?hatous , ?hatous ) without providing any Personal Data ",
       "label": "0",
       "label_name": "Other",
       "filename": "chatous.com"
@@ -171982,7 +171980,7 @@
     },
     {
       "record_index": 24568,
-      "sentence": "Alibaba.com Site : International - Espa?ol - Portugus - Deutsch - Fran?ais - Italiano - ????? - Pܧڧ - ?? ? - ձ ? - ????? ??????? - ?????? ? - Trk - Nederlands - ti?ng Vi?t - Indonesian - ????? ",
+      "sentence": "Alibaba.com Site : International - Espa?ol - Portugus - Deutsch - Fran?ais - Italiano - ????? - P\u0727\u06a7 - ?? ? - \u0571 ? - ????? ??????? - ?????? ? - Trk - Nederlands - ti?ng Vi?t - Indonesian - ????? ",
       "label": "0",
       "label_name": "Other",
       "filename": "rule.alibaba.com"
@@ -243669,7 +243667,7 @@
     },
     {
       "record_index": 34809,
-      "sentence": "ContactQuestions , comments and requests regarding this policy should be addressed to -Email- .TikTokCompanyAboutNewsroomContactProgramsTikTok for GoodTikTok for DevelopersAdvertise on TikTokCareersSupportHelp CenterSafety CenterCommunity GuidelinesLegalCookies PolicyPrivacy Policy for Younger UsersIntellectual Property PolicyLaw EnforcementPrivacy PolicyTerms of ServiceEnglishBahasa IndonesiaDeutschEnglishEspa?olFran?aisItalianoPolskiPortugusTi?ng Vi?tTrk?eܧڧ?????????ձZw????????????????????????????????????????????????????????? ? 2019 TikTok ",
+      "sentence": "ContactQuestions , comments and requests regarding this policy should be addressed to -Email- .TikTokCompanyAboutNewsroomContactProgramsTikTok for GoodTikTok for DevelopersAdvertise on TikTokCareersSupportHelp CenterSafety CenterCommunity GuidelinesLegalCookies PolicyPrivacy Policy for Younger UsersIntellectual Property PolicyLaw EnforcementPrivacy PolicyTerms of ServiceEnglishBahasa IndonesiaDeutschEnglishEspa?olFran?aisItalianoPolskiPortugusTi?ng Vi?tTrk?e\u0727\u06a7?????????\u0571Zw????????????????????????????????????????????????????????? ? 2019 TikTok ",
       "label": "0",
       "label_name": "Other",
       "filename": "TikTok "
@@ -251271,7 +251269,7 @@
     },
     {
       "record_index": 35895,
-      "sentence": "How we use cookies A cookie is a small file which asks permission to be placed on your computer’s hard drive ",
+      "sentence": "How we use cookies A cookie is a small file which asks permission to be placed on your computer\u2019s hard drive ",
       "label": "0",
       "label_name": "Other",
       "filename": "theorytestapp.co.uk"
@@ -251432,7 +251430,7 @@
     },
     {
       "record_index": 35918,
-      "sentence": "Driving Test Success is the UK’s best-selling range of revision aids for learner drivers and riders ",
+      "sentence": "Driving Test Success is the UK\u2019s best-selling range of revision aids for learner drivers and riders ",
       "label": "0",
       "label_name": "Other",
       "filename": "theorytestapp.co.uk"

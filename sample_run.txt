@@ -16,6 +16,7 @@ Terminal 2: run
 1-convert tsv to json
 2-histogram of classes
 3-histogram of sentence length for each class
+=============
 4-slice dataset to a proportional subset
 6-histogram of classes
 7-histogram of sentence length for each class
@@ -29,3 +30,9 @@ python PPGDPR_Classifier/analysis/initial_data_plot.py --input-path [] --output-
 
 # Plotting PreSlice 
 python PPGDPR_Classifier/analysis/initial_data_plot.py --input-path [] --output-dir []
+
+# Convert + Plot Preproccess
+python your_script_name.py \
+  --dataset-path data/data.tsv \
+  --json-output data/json_data/all_records.json \
+  --output-dir data/figures_plots
