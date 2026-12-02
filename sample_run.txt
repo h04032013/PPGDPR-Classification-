@@ -1,18 +1,10 @@
-#General tsv to json conversion
-python3 core/tsv_to_json.py \
-  --dataset-path [local dataset path] \
-  --start-index 0 \
-  --num_records 0 \
-  --output-path [local output path]
-Wrote 36610 records to [local dataset path]
-
 # Conversion with Embedding 
 Terminal 1: ollama serve
 Terminal 2: ollama pull _____
 Terminal 2: run
  python3 core/tsv_to_jsonembds.py --dataset-path [local dataset path] --num_records 5 --output-path [local output path] --embedding-model embeddinggemma
 
- #Pipeline:
+#Pipeline:
 1-convert tsv to json
 2-histogram of classes
 3-histogram of sentence length for each class
@@ -25,14 +17,11 @@ Terminal 2: run
 10-training script for NN
 11-Ollama script for 2 models
 
-# Conversion with Embedding 
-python PPGDPR_Classifier/analysis/initial_data_plot.py --input-path [] --output-dir []
-
-# Plotting PreSlice 
-python PPGDPR_Classifier/analysis/initial_data_plot.py --input-path [] --output-dir []
-
 # Convert + Plot Preproccess
 python your_script_name.py \
   --dataset-path data/data.tsv \
   --json-output data/json_data/all_records.json \
   --output-dir data/figures_plots
+
+# Slice the full JSON down to ~7k
+python core/slicing_data.py --input_json .../data/json_data/pipeline_all_records.json --output_json .../data/json_data/subset.json --target_size 7000 --seed 42
