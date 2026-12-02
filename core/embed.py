@@ -6,8 +6,6 @@ import urllib.request
 from pathlib import Path
 import numpy as np
 
-DEFAULT_PREFIX = "task: classification | query: "
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Embed each sentence in a PPGDPR JSON file with an Ollama embedding model")
     parser.add_argument("--input_json", type=Path, required=True, help="JSON from the preprocessing/slicing scripts")
@@ -18,6 +16,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--host", type=str, default="http://localhost:11434", help="Ollama server URL")
     parser.add_argument("--dim", type=int, default=None, help="Optional Matryoshka truncation (512, 256 or 128); embeddings are re-normalised")
     parser.add_argument("--batch_size", type=int, default=32)
+    parser.add_argument("--prompt_prefix", type=str, default="task: classification | query: ", help="Task prefix for Gemma formatting")    
     parser.add_argument("--limit", type=int, default=None, help="Only embed the first N records (quick test)")
     return parser.parse_args()
 
@@ -54,7 +53,7 @@ def normalize(x: np.ndarray) -> np.ndarray:
 def main() -> None:
     args = parse_args()
     records = load_records(args.input_json, args.limit)
-    texts = [(r["sentence"] or "") for r in records]
+    texts = [ args.prompt_prefix + (r["sentence"] or "") for r in records]
 
     chunks = []
     for start in range(0, len(texts), args.batch_size):
@@ -78,10 +77,10 @@ def main() -> None:
         record_index=np.array([r["record_index"] for r in records], dtype=np.int64),
         filename=np.array([r["filename"] for r in records]),
         model=np.array(args.model),
+        prompt_prefix = np.array(args.prompt_prefix)
     )
     size_mb = args.output_npz.stat().st_size / 1e6
     print(f"Saved {embeddings.shape} float32 embeddings to {args.output_npz} ({size_mb:.1f} MB)")
-
 
 if __name__ == "__main__":
     main()
