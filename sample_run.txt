@@ -8,10 +8,10 @@ Terminal 2: run
 1-convert tsv to json
 2-histogram of classes
 3-histogram of sentence length for each class
-=============
 4-slice dataset to a proportional subset
 6-histogram of classes
 7-histogram of sentence length for each class
+====
 8-training script for SVM
 9-training script for LogReg
 10-training script for NN
