@@ -17,14 +17,12 @@ Terminal 2: run
 10-training script for NN
 11-Ollama script for 2 models
 
-# Convert + Plot Preproccess
-python your_script_name.py \
-  --dataset-path data/data.tsv \
-  --json-output data/json_data/all_records.json \
-  --output-dir data/figures_plots
 
 # Slice the full JSON down to ~7k
 python core/slicing_data.py --input_json .../data/json_data/pipeline_all_records.json --output_json .../data/json_data/subset.json --target_size 7000 --seed 42
+
+# TSV to json then plot, full
+python core/preprocess_pipeline.py --dataset_path .../data.tsv --output_json .../full.json --figures_dir .../out/figs
 
 # Plot the subset from its JSON
 python core/preprocess_pipeline.py --input_json .../data/json_data/subset.json --figures_dir .../data/figures_plots --plot_prefix subset
