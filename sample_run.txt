@@ -1,8 +1,6 @@
-# Conversion with Embedding 
-Terminal 1: ollama serve
-Terminal 2: ollama pull _____
-Terminal 2: run
- python3 core/tsv_to_jsonembds.py --dataset-path [local dataset path] --num_records 5 --output-path [local output path] --embedding-model embeddinggemma
+#Before Anything:
+Conda deactivate base
+Conda activate nenv (check requirements.txt for needed libraries)
 
 #Pipeline:
 1-convert tsv to json
@@ -17,7 +15,6 @@ Terminal 2: run
 10-training script for NN
 11-Ollama script for 2 models
 
-
 # Slice the full JSON down to ~7k
 python core/slicing_data.py --input_json .../data/json_data/pipeline_all_records.json --output_json .../data/json_data/subset.json --target_size 7000 --seed 42
 
@@ -26,3 +23,8 @@ python core/preprocess_pipeline.py --dataset_path .../data.tsv --output_json ...
 
 # Plot the subset from its JSON
 python core/preprocess_pipeline.py --input_json .../data/json_data/subset.json --figures_dir .../data/figures_plots --plot_prefix subset
+
+# 4 Embedding with Ollama
+Terminal 1: ollama serve
+Terminal 2: ollama pull _____
+Terminal 2: python core/embed.py --input_json data/json_data/subset.json --output_npz data/vector_data/subset_emb.npz --limit 200

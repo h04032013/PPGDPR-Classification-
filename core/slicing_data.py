@@ -4,8 +4,6 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-EXPECTED_COLUMNS = {"label", "sentence", "filename"}
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Create a stratified subset of the PPGDPR JSON")
     parser.add_argument("--input_json", type=Path, required=True, help="Full-dataset JSON produced by the preprocessing script")
@@ -18,9 +16,6 @@ def load_dataframe(path: Path) -> pd.DataFrame:
     with path.open(encoding="utf-8") as f:
         data = json.load(f)
     df = pd.DataFrame(data["records"])
-    missing = EXPECTED_COLUMNS - set(df.columns)
-    if missing:
-        raise ValueError(f"Input JSON is missing columns: {sorted(missing)}")
     df["label"] = df["label"].astype(str)
     return df
 
