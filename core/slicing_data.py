@@ -24,7 +24,7 @@ def load_dataframe(path: Path) -> pd.DataFrame:
     df["label"] = df["label"].astype(str)
     return df
 
-#========AI Assisted Code Begin: Claude Sonnet 5.5, "Given repo [repo link], give me a function to slice my data with a distribution of classes proportional to full dataset keeping xxx and xxx as command line arguments"
+#========AI Assisted Code Begin: Claude Sonnet 5.5, "Given repo [repo link], give me a function to slice my data with a distribution of classes proportional to full dataset keeping xxx and xxx as command line arguments in my slicing script"
 def allocate_per_class(counts: pd.Series, target_size: int) -> pd.Series:
     exact = counts / counts.sum() * target_size
     alloc = np.floor(exact).astype(int)
@@ -35,8 +35,6 @@ def allocate_per_class(counts: pd.Series, target_size: int) -> pd.Series:
     return alloc
 
 def stratified_subset(df: pd.DataFrame, target_size: int, seed: int) -> pd.DataFrame:
-    if target_size > len(df):
-        raise ValueError(f"target_size ({target_size}) is larger than the dataset ({len(df)})")
 
     counts = df["label"].value_counts()
     alloc = allocate_per_class(counts, target_size)
