@@ -24,17 +24,26 @@ LABEL_NAMES = {
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser( description="Write one PPGDPR TSV record to a JSON file and create preprocessing plots")
-    parser.add_argument( "--dataset_path", type=Path, required=True, help=("Path to PPGDPR's data.tsv. If omitted, common side-by-side PPGDPR clone locations are checked."),)
-    parser.add_argument("--json_path", type=Path, required = True, help=f"JSON outputh path")
+    parser.add_argument( "--dataset_path", type=Path, help=("Path to PPGDPR's data.tsv. If omitted, common side-by-side PPGDPR clone locations are checked."),)
+    parser.add_argument("--input_json", type=Path, help="Input json path post slicing")
+    parser.add_argument("--output_json", type=Path, help=f"JSON outputh path after conversion before slicing")
     parser.add_argument("--figures_dir", type=Path, required=True, help=f"Dir for plotting figs",)
-    return parser.parse_args()
+    parser.add_argument("--plot_prefix", type=str, help="Prefix for figure filenames, e.g. 'subset' -> subset_class_distribution_pre.png")
+    args = parser.parse_args()
+
+    if args.dataset_path is not None and args.output_json is None:
+        parser.error("--output_json is required when using --dataset_path")
+
+    return args
 
 class PPGDPRPipeline:
 
-    def __init__(self, dataset_path: Path, json_path: Path, figures_dir: Path,):
+    def __init__(self, dataset_path: Path=None, output_json: Path=None, figures_dir: Path=None, input_json: Path=None, plot_prefix: str =""):
         self.dataset_path = dataset_path
-        self.json_path = json_path
+        self.output_json = output_json
+        self.input_json = input_json
         self.figures_dir = figures_dir
+        self.plot_prefix = f"{plot_prefix}"
 
     def convert_tsv_to_dataframe(self) -> pd.DataFrame:
         records = []
@@ -57,8 +66,22 @@ class PPGDPRPipeline:
 
         return df
 
+
+    def load_json_to_dataframe(self) -> pd.DataFrame:
+        with self.input_json.open(encoding="utf-8") as input_file:
+            data = json.load(input_file)
+ 
+        df = pd.DataFrame(data["records"])
+ 
+        df["sentence"] = df["sentence"].fillna("")
+        df["label"] = df["label"].astype(str)
+        df["label_name"] = df["label"].map(LABEL_NAMES).fillna("Unknown")
+        df["sentence_length_words"] = df["sentence"].str.split().str.len()
+ 
+        return df
+
     def save_json(self, df: pd.DataFrame) -> None:
-        self.json_path.parent.mkdir(parents=True, exist_ok=True)
+        self.output_json.parent.mkdir(parents=True, exist_ok=True)
 
 #======Start: AI Assisted portion ChatGPT 5.6 Terra
         records = df.drop(columns=["sentence_length_words"]).to_dict(orient="records")
@@ -69,7 +92,7 @@ class PPGDPRPipeline:
             "records": records,
         }
 #=======End: AI Assisted portion ChatGPT 5.6 Terra
-        with self.json_path.open("w",encoding="utf-8",) as output_file:
+        with self.output_json.open("w",encoding="utf-8",) as output_file:
             json.dump(output, output_file, indent=2)
 
     def plot_class_dist(self, df: pd.DataFrame) -> None:
@@ -79,7 +102,7 @@ class PPGDPRPipeline:
         plt.ylabel("Frequency")
         plt.xticks(rotation=45, ha="right")
         plt.tight_layout() 
-        plt.savefig(self.figures_dir / "class_distribution_pre.png")
+        plt.savefig(self.figures_dir / f"{self.plot_prefix}_class_distribution_pre.png")
         plt.close()
 
     def plot_sentence_length(self, df: pd.DataFrame) -> None:
@@ -93,12 +116,15 @@ class PPGDPRPipeline:
             plt.xlabel("Sentence length (words)")
             plt.ylabel("Frequency")
         plt.tight_layout()
-        plt.savefig(self.figures_dir/ "sentence_lengths_by_class.png")
+        plt.savefig(self.figures_dir/ f"{self.plot_prefix}_sentence_lengths_by_class.png")
         plt.close()
 
     def run(self) -> None:
-        df = self.convert_tsv_to_dataframe()
-        self.save_json(df)
+        if self.input_json is not None:
+            df = self.load_json_to_dataframe()
+        else: 
+            df = self.convert_tsv_to_dataframe()
+            self.save_json(df)
         self.plot_class_dist(df)
         self.plot_sentence_length(df)
 
@@ -107,7 +133,9 @@ def main() -> None:
 
     pipeline = PPGDPRPipeline(
         dataset_path=args.dataset_path,
-        json_path=args.json_path,
+        output_json=args.output_json,
+        input_json=args.input_json,
+        plot_prefix = args.plot_prefix,
         figures_dir=args.figures_dir,
     )
     pipeline.run()

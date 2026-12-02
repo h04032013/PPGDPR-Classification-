@@ -25,3 +25,6 @@ python your_script_name.py \
 
 # Slice the full JSON down to ~7k
 python core/slicing_data.py --input_json .../data/json_data/pipeline_all_records.json --output_json .../data/json_data/subset.json --target_size 7000 --seed 42
+
+# Plot the subset from its JSON
+python core/preprocess_pipeline.py --input_json .../data/json_data/subset.json --figures_dir .../data/figures_plots --plot_prefix subset
