@@ -46,11 +46,10 @@ def main() -> None:
     print(table.round(3).to_string())
     print(f"\nOverall accuracy {np.mean(y == pred):.3f} | macro precision {macro[0]:.3f}, recall {macro[1]:.3f}, F1 {macro[2]:.3f}")
 
-    tag = f"{args.input_npz.stem}_{name}" + ("_unbalanced" if args.no_balance else "balanced")
+    tag = f"{args.input_npz.stem}_{name}" + ("_unbalanced" if args.no_balance else "_balanced")
     args.output_dir.mkdir(parents=True, exist_ok=True)
     args.figures_dir.mkdir(parents=True, exist_ok=True)
     table.to_csv(args.output_dir / f"{tag}_per_class_metrics.csv")
-    pd.DataFrame(cm, index=classes, columns=classes).to_csv(args.output_dir / f"{tag}_confusion_matrix.csv")
     fig, ax = plt.subplots(figsize=(11, 9))
     ConfusionMatrixDisplay.from_predictions(y, pred, labels=classes, display_labels=[f"{c}: {NAMES[int(c)]}" for c in classes],
                                             normalize="true", values_format=".2f", xticks_rotation=45, cmap="Blues", ax=ax)

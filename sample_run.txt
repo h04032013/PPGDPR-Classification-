@@ -32,10 +32,10 @@ Terminal 2: ollama pull _____
 Terminal 2: python src/embed.py --input_json data/json_data/18k_samples.json --output_npz data/vector_data/18k_samples_emb.npz --limit 7000
 
 # 5 LogReg training
-python core/train_logreg.py --input_npz data/vector_data/18k_subset_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --C 100 --no_balance
+python src/train_logreg.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --C 100 --no_balance
 
 # 6 SVM training
-python core/train_svm.py --input_npz data/vector_data/18k_subset_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --kernel linear --C 1 --no_balance
+python src/train_svm.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --kernel linear --C 1 --no_balance
 
 #7 MLP training
-python core/train_mlp.py --input_npz data/vector_data/18k_subset_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --hidden 256,128 --no_balance
+python src/train_mlp.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --hidden 256,128 --no_balance

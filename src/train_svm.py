@@ -51,7 +51,7 @@ def main() -> None:
     print(table.round(3).to_string())
     print(f"\nOverall accuracy {np.mean(y == pred):.3f} | macro precision {macro[0]:.3f}, recall {macro[1]:.3f}, F1 {macro[2]:.3f}")
 
-    tag = f"{args.input_npz.stem}_{name}" + ("_unbalanced" if args.no_balance else "balanced")
+    tag = f"{args.input_npz.stem}_{name}" + ("_unbalanced" if args.no_balance else "_balanced")
     args.output_dir.mkdir(parents=True, exist_ok=True)
     args.figures_dir.mkdir(parents=True, exist_ok=True)
     table.to_csv(args.output_dir / f"{tag}_per_class_metrics.csv")
