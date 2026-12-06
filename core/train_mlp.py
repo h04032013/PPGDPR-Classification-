@@ -21,8 +21,8 @@ def label_name(label) -> str:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="MLP on PPGDPR sentence embeddings (5-fold CV, folds grouped by policy file)")
     parser.add_argument("--input_npz", type=Path, required=True, help="Embeddings .npz from core/embed.py")
-    parser.add_argument("--output_dir", type=Path, default=ROOT / "data" / "results", help="Metrics CSVs (default: data/results)")
-    parser.add_argument("--figures_dir", type=Path, default=ROOT / "data" / "figures_plots", help="Confusion matrix PNG (default: data/figures_plots)")
+    parser.add_argument("--output_dir", type=Path, required=True, help="Metrics CSVs (default: data/results)")
+    parser.add_argument("--figures_dir", type=Path, required=True, help="Confusion matrix PNG (default: data/figures_plots), add training params used")
     parser.add_argument("--no_balance", action="store_true", help="Train without class balancing (default is balanced)")
     parser.add_argument("--hidden", type=str, default="256", help="Hidden layer sizes, comma separated, e.g. 256 or 256,128")
     return parser.parse_args()
