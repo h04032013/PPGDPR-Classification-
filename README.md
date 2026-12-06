@@ -34,8 +34,8 @@ PPGDPR_Classifier/
         └── subset_sizes/
 ├── figures/ # charts for performance metrics and preprocess data distributions
     └── subset_sizes/
-├── .gitignore #contains embeddings for entire dataset (too large to push)
-├── Original PPGDPR pulled from repo
+├── .gitignore #contains embeddings for entire dataset (too large to push) and PPGDPR
+├── PPGDPR - Original PPGDPR pulled from repo (git ignored) (1)
     ├── data/ #raw tsv data and a readme
     └── .gitattributes
 └── sample_run.txt # sample run commands for all steps in pipeline and pipeline description
@@ -43,5 +43,5 @@ PPGDPR_Classifier/
 ```
 # Reference
 - https://huggingface.co/docs/transformers/en/model_doc/embedding_gemma2 
-- https://github.com/ppcompliance/PPGDPR 
+- (1) https://github.com/ppcompliance/PPGDPR 
 - I personally use this template for my repo organizations so you know it's not ai: https://github.com/h04032013/llm-guardrails/blob/haylin-data/README.md 

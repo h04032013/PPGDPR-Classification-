@@ -9,13 +9,12 @@ Conda activate nenv (check requirements.txt for needed libraries)
 4-slice dataset to a proportional subset
 6-histogram of classes
 7-histogram of sentence length for each class
-8-training script for SVM
-    (Output is )
-9-training script for LogReg
-    (Output is )
+8-training script for LogReg
+    (Output is accuracy by class, confusion matrix)
+9-training script for SVM
+    (Output is accuracy by class, confusion matrix)
 10-training script for NN
     (Output is loss curve, cross validation graph, accuracy per class)
-11-Ollama script for 2 models
 
 # tsv to json then plot, full
 python src/preprocess_pipeline.py --dataset_path PPGDPR/data/data.tsv --output_json data/json_data/36k_records.json --figures_dir figures/36k --plot_prefix 36k
