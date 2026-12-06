@@ -9,7 +9,7 @@ conda activate nenv
 ```
 Next, install the required packages:
 ```bash
-check requirements.text 
+check requirements.txt 
 
 ```
 2. Ollama for Embedding Step + LLM as Judge Inference:
@@ -24,10 +24,9 @@ Terminal 2: python sample_script.py --sample_args sample_arg
 PPGDPR_Classifier/
 ├── core #Data Preprocessing and training 
     ├── embed.py #Read json input data and convert text embeddings to npz file
-    ├── ollama_inference.py
     ├── preprocess_pipeline.py #Converts raw tsv to json and plots dataset distribution, conversion is optional for subsets
-    ├── [training_scripts].py #creates a smaller subset with proportional distribution
-    └── dataset_utils.py #parsing think traces from OSS models
+    ├── slicing_data.py #creates a smaller subset with proportional distribution
+    └── [training_scripts].py
 ├── data/ #converted PPGDOR json data, embeddings, training performance metrics
     ├── json_data/ #either full or different size subsets of ppgdpr after converting to json from preprocess_pipeline
     ├── vector_data/ #npz storage of text embeddings, json storage is too large

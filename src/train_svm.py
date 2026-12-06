@@ -35,7 +35,6 @@ def main() -> None:
     name = f"svm_{args.kernel}"
     weight = None if args.no_balance else "balanced"
 
-    # Every sentence is predicted exactly once, by a model that never saw its policy file
     pred = np.empty_like(y)
     for train, test in StratifiedGroupKFold(5, shuffle=True, random_state=42).split(X, y, groups):
         model = (SVC(kernel="rbf", C=args.C, class_weight=weight, cache_size=1000) if args.kernel == "rbf"

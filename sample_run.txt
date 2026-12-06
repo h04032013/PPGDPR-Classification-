@@ -12,22 +12,24 @@ Conda activate nenv (check requirements.txt for needed libraries)
 8-training script for SVM
     (Output is )
 9-training script for LogReg
+    (Output is )
 10-training script for NN
+    (Output is loss curve, cross validation graph, accuracy per class)
 11-Ollama script for 2 models
 
 # tsv to json then plot, full
-python core/preprocess_pipeline.py --dataset_path data/data.tsv --output_json data/json_data/all_records.json --figures_dir data/figures_plots --plot_prefix full
+python src/preprocess_pipeline.py --dataset_path PPGDPR/data/data.tsv --output_json data/json_data/36k_records.json --figures_dir figures/36k --plot_prefix 36k
 
-# 2. Slice the full JSON down to ~7k
-python core/slicing_data.py --input_json data/json_data/all_records.json --output_json data/json_data/18k_subset.json --target_size 18000 --seed 42
+# 2. Slice the full JSON down to ~7k (I then moved on to 18k)
+python src/slicing_data.py --input_json data/json_data/36k_samples.json --output_json data/json_data/18k_samples.json --target_size 18000 --seed 42
 
 # 3. Plot the subset from its JSON
-python core/preprocess_pipeline.py --input_json data/json_data/18k_subset.json --figures_dir figures/18k --plot_prefix 18k_subset
+python src/preprocess_pipeline.py --input_json data/json_data/7k_samples.json --figures_dir figures/18k --plot_prefix 7k_
 
 # 4 Embedding with Ollama
 Terminal 1: ollama serve
 Terminal 2: ollama pull _____
-Terminal 2: python core/embed.py --input_json data/json_data/18k_subset.json --output_npz data/vector_data/18k_subset_emb.npz --limit 18000
+Terminal 2: python src/embed.py --input_json data/json_data/18k_samples.json --output_npz data/vector_data/18k_samples_emb.npz --limit 7000
 
 # 5 LogReg training
 python core/train_logreg.py --input_npz data/vector_data/18k_subset_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --C 100 --no_balance
