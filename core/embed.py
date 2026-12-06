@@ -16,6 +16,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--host", type=str, default="http://localhost:11434", help="Ollama server URL")
     parser.add_argument("--dim", type=int, default=None, help="Optional Matryoshka truncation (512, 256 or 128); embeddings are re-normalised")
     parser.add_argument("--batch_size", type=int, default=32)
+    #this is specific to gemma, may vary based on model
     parser.add_argument("--prompt_prefix", type=str, default="task: classification | query: ", help="Task prefix for Gemma formatting")    
     parser.add_argument("--limit", type=int, default=None, help="Only embed the first N records (quick test)")
     return parser.parse_args()
