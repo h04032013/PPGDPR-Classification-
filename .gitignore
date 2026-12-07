@@ -1,3 +1,4 @@
 PPGDPR/*
 data/json_data/all_embeddings.json
-priv_sample_runs.txt
+data/training_metrics/18k/512hdl
+figures/tables

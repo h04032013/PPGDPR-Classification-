@@ -24,7 +24,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output_dir", type=Path, required=True, help="Metrics CSVs (default: data/results)")
     parser.add_argument("--figures_dir", type=Path, required=True, help="Confusion matrix PNG (default: data/figures_plots), add training params used")
     parser.add_argument("--no_balance", action="store_true", help="Train without class balancing (default is balanced)")
-    parser.add_argument("--hidden", type=str, default="256", help="Hidden layer sizes, comma separated, e.g. 256 or 256,128")
+    parser.add_argument("--hidden", type=str, default="512", help="Hidden layer sizes, comma separated, e.g. 256 or 256,128")
     return parser.parse_args()
 
 def main() -> None:

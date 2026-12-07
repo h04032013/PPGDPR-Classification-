@@ -37,4 +37,4 @@ python src/train_logreg.py --input_npz data/vector_data/18k_samples_emb.npz --ou
 python src/train_svm.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --kernel linear --C 1 --no_balance
 
 #7 MLP training
-python src/train_mlp.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k --figures_dir figures/18k --hidden 256,128 --no_balance
+python src/train_mlp.py --input_npz data/vector_data/18k_samples_emb.npz --output_dir data/training_metrics/18k/512hdl --figures_dir figures/18k/512 --hidden 512 --no_balance
